@@ -86,6 +86,7 @@ Controlled experiments, large-scale audits, and empirical studies on AI citation
 - [Generative Engine Optimization: How to Dominate AI Search](https://arxiv.org/abs/2509.08919) - Systematic large-scale study documenting an overwhelming earned-media bias across ChatGPT, Perplexity, and Gemini (Chen et al., 2025); third-party authoritative mentions far outperform owned content, and engine-specific and language-specific strategies are necessary because no single cross-platform approach transfers reliably.
 
 - [The Discovery Gap: Product Hunt Startups in LLM Discovery](https://arxiv.org/abs/2601.00912) - LLMs recognize products by name at 99% but surface them in organic discovery queries at only 3–8% (Sharma, 2026); traditional SEO signals - referring domains and community rank - predicted Perplexity visibility better than any AI-specific tactic, making SEO foundation a prerequisite for LLM discoverability rather than an alternative to it.
+- [Automated SEO & AI Search Citation Benchmarks (240-URL Study, Dec 2026)](https://github.com/jeremy665/ai-seo-automation-benchmarks) - Open JSON dataset and breakdown of 240 URLs across 151 domains cited by ChatGPT and Perplexity across 10 commercial SEO software prompts.
 
 ### Causal Inference & Methodology
 
