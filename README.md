@@ -270,6 +270,8 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal SEO agent skill for Claude Code: 25+ sub-skills and 18 specialist agents covering technical SEO, E-E-A-T, Schema.org (30+ types), GEO/AEO via `/seo geo` sub-skill, backlink analysis, local SEO, semantic clustering, and e-commerce; SPA-aware via Playwright with optional Firecrawl and DataForSEO MCP extensions. 9,900 stars, Python. MIT.
 
+- [ai-visibility-benchmark-2026](https://github.com/citedpulse/ai-visibility-benchmark-2026) - Zero-dependency Node/Bun CLI auditing 12 AI search vs training bots in robots.txt, non-JS SSR readability, JSON-LD syntax validity, and /llms.txt spec hygiene (false-200 HTML detection and token estimate), paired with a December 2026 10-brand SaaS benchmark dataset by CitedPulse. MIT license, JavaScript.
+
 ### AI Visibility Monitoring
 
 - [elmo](https://github.com/elmohq/elmo) - Self-hosted visibility monitor tracking ChatGPT, Claude, and Perplexity with competitor benchmarking and full data ownership; stack: Docker Compose + PostgreSQL + TanStack Start; actively maintained through v0.2.13. 148 stars, TypeScript. MIT.
