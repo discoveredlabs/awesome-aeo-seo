@@ -288,6 +288,8 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 
 - [aeo.js](https://github.com/multivmlabs/aeo.js) - Framework-agnostic library generating llms.txt, robots.txt, sitemaps, and JSON-LD structured data with a browser-based AI-crawler visibility scorer and markdown widget; supports Astro, Next.js, Nuxt, Remix, SvelteKit, Angular, Vite, and CLI. 100 stars, TypeScript. MIT.
 
+- [Event JSON-LD Checker](https://github.com/rrishijain/event-jsonld-checker) - Checks local Event, EducationEvent, and ConferenceEvent markup for missing locations, malformed dates, and end times before the start.
+
 - [agent-seo](https://github.com/pontiggia/agent-seo) - Middleware detecting 17+ AI crawler user agents (GPTBot, ClaudeBot, and others) and serving clean Markdown instead of HTML; adapters for Next.js, Express, Fastify, and Hono - the server-side content negotiation option for server-rendered frameworks without CDN transform support.
 
 ### Data & Research
