@@ -261,6 +261,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - 47 research-backed checks across 8 scoring categories (0–100), querying real engines (ChatGPT, Perplexity, Gemini, Google AI Overviews, Claude) to verify actual citations; auto-generates llms.txt, JSON-LD schema, and robots.txt rules with CLI, Python library, MCP server, Astro integration, and CI/CD support. 502 stars, Python.
 
 - [AutoGEO](https://github.com/cxcscmu/AutoGEO) - ICLR 2026 implementation automatically extracting content preferences from generative engines and rewriting documents to improve AI citation rates; two modes: AutoGEOAPI (prompt-based) and AutoGEOMini (RL-trained), evaluated with GEO visibility score and GEU utility preservation metric. 177 stars, Python.
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - Python CLI auditing robots.txt (including the 8 major AI crawlers), sitemap.xml, llms.txt and JSON-LD with a weighted 0-100 readiness score and an explicit blocking-errors list; at curation date (2026-12-09) it scored 90/100 on its own site and 65/100 on python.org (missing llms.txt and sitemap.xml), released v1.0.0 under MIT. 0 stars, Python.
 
 - [GEO](https://github.com/GEO-optim/GEO) - Reference implementation from the KDD 2024 foundational paper: GEO-BENCH dataset, custom optimization function framework, and leaderboard - the empirical baseline against which subsequent GEO claims should be validated. 293 stars, Python.
 
