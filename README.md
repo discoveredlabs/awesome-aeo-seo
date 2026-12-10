@@ -269,6 +269,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 - [seobuild-onpage](https://github.com/gbessoni/seobuild-onpage) - Full page generation pipeline: pulls live SERP data, analyzes top competitors, extracts People Also Ask, finds content gaps, and writes structured pages with FAQ sections and schema markup; includes a 55-point post-generation quality checklist targeting Google AI Overviews and Perplexity explicitly. 218 stars, Python. MIT.
 
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal SEO agent skill for Claude Code: 25+ sub-skills and 18 specialist agents covering technical SEO, E-E-A-T, Schema.org (30+ types), GEO/AEO via `/seo geo` sub-skill, backlink analysis, local SEO, semantic clustering, and e-commerce; SPA-aware via Playwright with optional Firecrawl and DataForSEO MCP extensions. 9,900 stars, Python. MIT.
+- **[ChiroFlow Clinic Growth MCP](https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp)** — Free zero-auth remote Streamable HTTP MCP server (`https://chiroflow.ai/api/mcp`) with live local clinic AI search visibility checks across ChatGPT, Gemini, Google AI, and Perplexity.
 
 ### AI Visibility Monitoring
 
