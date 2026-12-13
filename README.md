@@ -298,7 +298,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) - Autonomous research agent that plans, searches, scrapes, and synthesizes reports with citations; most relevant for competitive intelligence, content gap analysis, and building the type of citation-worthy original research that the citation data shows dominates AI engine outputs. 27,900 stars, Python.
 
-- [chinese-ai-engine-sources](https://github.com/ZhiMaHang/chinese-ai-engine-sources) - Open longitudinal dataset (CC BY 4.0) of cited domains across up to 10 Chinese and global AI search engines (Wenxin, Doubao, Yuanbao, StepFun, GLM, ChatGPT, Qwen, Perplexity, DeepSeek, Gemini) over 45 Chinese GEO prompts across 20 weekly rounds (4,636 to 23,319 citations per issue, up to 3,547 unique domains), paired with an MIT-licensed Python script for exact article-ID citation matching across mirror domains. 2 stars, Python. CC BY 4.0 / MIT.
+- [chinese-ai-engine-sources](https://github.com/ZhiMaHang/chinese-ai-engine-sources) - Open longitudinal dataset (CC BY 4.0) of cited domains tracked across 12 Chinese and global AI search engines (Doubao, DeepSeek, Kimi, Qwen, Wenxin, Yuanbao, GLM, StepFun, ChatGPT, Grok [replaced Claude in Dec 2026], Gemini, Perplexity; 10–11 engines with valid runs per historical issue) over 45 Chinese GEO prompts across 20 weekly rounds (4,636 to 23,319 citations per issue, up to 3,547 unique domains), paired with an MIT-licensed Python script for exact article-ID citation matching across mirror domains. 2 stars, Python. CC BY 4.0 / MIT.
 
 ---
 
