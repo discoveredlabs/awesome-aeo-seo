@@ -77,6 +77,8 @@ Controlled experiments, large-scale audits, and empirical studies on AI citation
 
 ### Scale Audits & Brand Visibility
 
+- [State of AI Recommendations Index (LLM Monster)](https://llmmonster.com/index/) - Empirical benchmark of 10,128 real buyer answers and 43,696 extracted citations across 6 AI assistants (ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews, Google AI Mode) with 95% confidence intervals; finds 93.9% of cited links point to third-party pages rather than the recommended company's own domain, with citation rates ranging from 85.1% in Google AI Mode to 100.0% in Perplexity.
+
 - [Generative Engine Optimization at Scale: Measuring Brand Visibility](https://arxiv.org/abs/2606.20065) - 100K+ AI search responses across 100+ brands mapping a three-tier visibility hierarchy (Kumar, 2026); best-of listicles account for ~21% of citations (highest of any format), YouTube and Reddit dominate non-corporate cited sources, brand maturity strongly predicts visibility tier, and sentiment framing fluctuates 6.7× more than mention frequency.
 
 - [AI Brand Authority Index: 2.9 Million Brands by Associative Embeddedness in Gemini](https://dejan.ai/blog/brands/) - Graph-based brand visibility study: 200,000 recall surveys seed 5,892 brands, association queries grow the graph to 2.9 million nodes, Personalized PageRank with seed-weighted teleportation computes authority scores; key finding is that non-seed brands (not directly recalled) rank highest through "dense intersections of associations from high-authority seeds" rather than direct recall - establishing network centrality in brand association graphs as a measurable AEO signal distinct from direct name recall.
