@@ -87,7 +87,7 @@ Controlled experiments, large-scale audits, and empirical studies on AI citation
 
 - [The Discovery Gap: Product Hunt Startups in LLM Discovery](https://arxiv.org/abs/2601.00912) - LLMs recognize products by name at 99% but surface them in organic discovery queries at only 3–8% (Sharma, 2026); traditional SEO signals - referring domains and community rank - predicted Perplexity visibility better than any AI-specific tactic, making SEO foundation a prerequisite for LLM discoverability rather than an alternative to it.
 
-- [U.S. Local Healthcare & Beauty AI Search Visibility Benchmarks (2026)](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) - CC-BY-4.0 empirical audit (Zenodo DOI 10.5281/zenodo.25267294) covering 580+ NPI-verified U.S. dental and medical spa clinics plus luxury beauty markets across ChatGPT Search and Gemini, documenting 87.6% independent dental clinic absence across 201 live-probed practices in five metros and 21x Yelp-to-clinic citation skew in local recommendations.
+- [U.S. Local Healthcare & Beauty AI Search Visibility Benchmarks (2026)](https://github.com/lsyu9/ai-search-visibility-benchmarks-2026) - CC-BY-4.0 empirical audit (Zenodo DOI 10.5281/zenodo.25267294) covering 340 U.S. CMS NPI dental practices (4 cities) and 240 licensed medical spas (3 cities) plus bi-coastal beauty studios across ChatGPT Search and Google Gemini, documenting 82.6% (100/121) dental practice invisibility, 96.25% (77/80) Miami med spa invisibility, and sharp Yelp-vs-clinic citation divergence across engines.
 
 ### Causal Inference & Methodology
 
