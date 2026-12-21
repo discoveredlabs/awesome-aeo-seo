@@ -279,6 +279,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 - [ai-brand-monitor-mcp](https://github.com/khadinakbarlabs/ai-brand-monitor-mcp) - MCP server tracking brand visibility across Perplexity, ChatGPT, Claude, and Gemini with domain citation detection, competitor co-mention analysis, and a 0–100 GEO visibility score with actionable recommendations; deployable inside any MCP-compatible coding assistant or agent pipeline. 56 stars, TypeScript. MIT.
 
 - [ansvisor](https://github.com/ansvisor/ansvisor) - Self-hosted citation tracker (Next.js 16 + Express + PostgreSQL) monitoring 8+ AI engines with weekly trend dashboards, topic/intent clustering, URL-level citation analytics with geographic breakdown, and AI-generated content briefs with CMS webhook delivery. 36 stars, TypeScript. MIT.
+- [SupaSEO](https://supaseo.dev) - SEO rank tracker, Google Maps visibility, site audit, and 12-engine AI citation & GEO visibility tracker.
 
 ### Technical Infrastructure
 
