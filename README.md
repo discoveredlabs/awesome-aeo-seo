@@ -231,6 +231,9 @@ Reddit is a high-leverage AEO surface that most technical teams underinvest in b
 
 - [One Polluted Page Is Enough](https://arxiv.org/abs/2606.13610) - A single strategically placed document in the retrieval corpus steers AI recommendations across all tested models (Luo and Chen, 2026); the corollary for legitimate AEO: one high-authority third-party mention on a well-ranked domain can meaningfully lift brand surfacing in AI-generated recommendations.
 
+
+- [UGC for AEO: 10-Platform AI Crawler & robots.txt Audit](https://neougc.com/blog/how-to-use-ugc-for-aeo-geo-brand-discovery) - Empirical audit checking public `robots.txt` rules across 10 UGC platforms (YouTube, Trustpilot, G2, LinkedIn, TikTok, Instagram, Facebook, X, Amazon, Reddit) against `OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`, and `Googlebot`, plus non-JS HTML fetch checks on YouTube watch pages and a dual-publish workflow matching cross-engine citation splits.
+
 > **Research gap:** No peer-reviewed paper exists specifically analyzing Reddit as a controlled AEO optimization surface. The Discovered Labs research above is the primary empirical source for this section.
 
 ---
