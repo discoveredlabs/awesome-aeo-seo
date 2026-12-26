@@ -299,6 +299,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) - Autonomous research agent that plans, searches, scrapes, and synthesizes reports with citations; most relevant for competitive intelligence, content gap analysis, and building the type of citation-worthy original research that the citation data shows dominates AI engine outputs. 27,900 stars, Python.
 
 ---
+- [Open GEO Benchmarks](https://github.com/emirflux/open-geo-benchmarks) - Reproducible MIT 5-test comparison of GEO tools alongside a 10,344-domain crawl (4,573 HTTP 200 reachable; 53.1% lacking Entity JSON-LD) with CSV/JSON exports.
 
 ## Related Lists
 
