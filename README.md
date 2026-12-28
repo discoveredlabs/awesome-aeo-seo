@@ -290,6 +290,8 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 
 - [agent-seo](https://github.com/pontiggia/agent-seo) - Middleware detecting 17+ AI crawler user agents (GPTBot, ClaudeBot, and others) and serving clean Markdown instead of HTML; adapters for Next.js, Express, Fastify, and Hono - the server-side content negotiation option for server-rendered frameworks without CDN transform support.
 
+- [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) - Open-source Cloudflare Workers edge anti-scraping defense that blocks spoofed bots and scrapers at 0ms using 64-shard Durable Objects, honeypots, and Turnstile/SHA-256 PoW while keeping a 0ms network-verified fast-path via `request.cf.verifiedBotCategory` for search engines, AI platform bots, AI agents, PageSpeed, and public manifests (`/llms.txt`, `/agents.md`, `/.well-known/*`), TypeScript, MIT.
+
 ### Data & Research
 
 - [open-seo](https://github.com/every-app/open-seo) - Open-source SEO data platform: keyword research, rank tracking, competitor analysis, backlink analysis, and site audits with an MCP interface for AI agent workflows; self-hostable via Docker or Cloudflare with optional Google Search Console integration. 3,100 stars, TypeScript. MIT.
