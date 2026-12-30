@@ -87,7 +87,7 @@ Controlled experiments, large-scale audits, and empirical studies on AI citation
 
 - [The Discovery Gap: Product Hunt Startups in LLM Discovery](https://arxiv.org/abs/2601.00912) - LLMs recognize products by name at 99% but surface them in organic discovery queries at only 3–8% (Sharma, 2026); traditional SEO signals - referring domains and community rank - predicted Perplexity visibility better than any AI-specific tactic, making SEO foundation a prerequisite for LLM discoverability rather than an alternative to it.
 
-- [State of AI Crawlers 2026: 100-Brand Empirical Dataset](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Open CSV/JSON benchmark auditing 100 public SaaS, D2C, and publisher domains in December 2026 (95 reachable robots.txt files) for explicit OAI-SearchBot, PerplexityBot, and ClaudeBot rules, /llms.txt, /pricing.md, and server-rendered Product/Offer JSON-LD adoption.
+- [State of AI Crawlers 2026: 100-Brand Empirical Dataset](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Open CSV/JSON benchmark auditing 100 public domains (45 D2C, 45 B2B SaaS, and 10 agencies) in December 2026 (95 reachable robots.txt files) for explicit OAI-SearchBot, PerplexityBot, and ClaudeBot rules, /llms.txt, /pricing.md, and server-rendered Product/Offer JSON-LD adoption.
 
 ### Causal Inference & Methodology
 
