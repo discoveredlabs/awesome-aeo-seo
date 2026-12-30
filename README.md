@@ -87,6 +87,8 @@ Controlled experiments, large-scale audits, and empirical studies on AI citation
 
 - [The Discovery Gap: Product Hunt Startups in LLM Discovery](https://arxiv.org/abs/2601.00912) - LLMs recognize products by name at 99% but surface them in organic discovery queries at only 3–8% (Sharma, 2026); traditional SEO signals - referring domains and community rank - predicted Perplexity visibility better than any AI-specific tactic, making SEO foundation a prerequisite for LLM discoverability rather than an alternative to it.
 
+- [State of AI Crawlers 2026: 100-Brand Empirical Dataset](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Open CSV/JSON benchmark auditing 100 public SaaS, D2C, and publisher domains in December 2026 (95 reachable robots.txt files) for explicit OAI-SearchBot, PerplexityBot, and ClaudeBot rules, /llms.txt, /pricing.md, and server-rendered Product/Offer JSON-LD adoption.
+
 ### Causal Inference & Methodology
 
 - [Disentangling AEO from Platform Growth](https://arxiv.org/abs/2606.04362) - Natural experiment using untreated pages as controls isolates true causal AEO effect from ChatGPT's underlying platform growth (Watanabe and Nakayashiki, 2026); genuine AEO lift was 1.82× ChatGPT referral (95% CI: 1.31–2.54, p=0.001) while site-wide ChatGPT traffic grew 5.7× from platform expansion alone - the canonical methodological warning for AEO attribution.
