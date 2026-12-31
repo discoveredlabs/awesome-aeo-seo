@@ -280,6 +280,8 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 
 - [ansvisor](https://github.com/ansvisor/ansvisor) - Self-hosted citation tracker (Next.js 16 + Express + PostgreSQL) monitoring 8+ AI engines with weekly trend dashboards, topic/intent clustering, URL-level citation analytics with geographic breakdown, and AI-generated content briefs with CMS webhook delivery. 36 stars, TypeScript. MIT.
 
+- [pulseagent-mcp-server](https://github.com/iPythoning/pulseagent-mcp-server) - Open-source MCP server for AI Search Visibility (GEO/AEO) audits, website agent-readiness scoring, and structured discoverability checks directly inside Claude, Cursor, and coding-agent workflows. TypeScript. MIT.
+
 ### Technical Infrastructure
 
 - [llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) - Largest curated directory of llms.txt implementations (863 stars): searchable registry with generators, validators, and integration guides for Next.js, Docusaurus, Hugo, and Astro - the primary reference for the llms.txt standard.
