@@ -252,6 +252,8 @@ For a curated list of agentic GEO frameworks, MCP servers for SEO data, agent sk
 
 ---
 
+- [WareRushAI](https://warerushai.com) - Official OAuth 2.1 Remote MCP Server (`com.warerushai/warerushai`) exposing structured European e-commerce catalogs, automated procurement, and AI reorder/dead-stock forecasting to autonomous AI agents.
+
 ## Open Source Tools
 
 GitHub repositories with runnable code. Stars noted as of curation date. Vendor names appear in descriptions where relevant; no vendor URLs are linked.
