@@ -189,6 +189,8 @@ Implementation references for engineers configuring sites for AI crawler access,
 
 - [Agentic Browsing Checker](https://discoveredlabs.com/tools/agentic-browsing-checker) - Free tool running 19 checks across the OPERABLE framework's eight pillars: WebMCP tool registration, form annotation coverage, accessibility tree quality, llms.txt validation, ARIA live region coverage, button keyboard operability, and AI crawler robots.txt access; uses Puppeteer, Lighthouse, and WebMCP W3C draft compliance testing, delivers a scored report by email in 45–90 seconds.
 
+- [OES DIGITAL AI Bot Access Checker & llms.txt Generator](https://oesalgo.com/ai-bot-access-checker-hk.html) - Free 13-bot AI crawler access checker, `robots.txt` generator, and bilingual `llms.txt` builder.
+
 - [AI Assist Widget](https://discoveredlabs.com/tools/ai-assist-widget) - Free tool: single script tag (<5KB minified, zero external dependencies, CSS scoped with unique IDs) that adds a floating bar of buttons opening ChatGPT, Claude, Perplexity, Grok, or Gemini in a new tab with the current page URL pre-filled in the prompt; configurable engine selection, position, colors, labels, and default prompt; no tracking, analytics, or external requests - runs entirely in-browser; each visitor interaction exposes the page to an AI system that processes and learns from the content.
 
 ---
