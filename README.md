@@ -259,6 +259,7 @@ GitHub repositories with runnable code. Stars noted as of curation date. Vendor 
 ### Audit & Optimization
 
 - [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) - 47 research-backed checks across 8 scoring categories (0–100), querying real engines (ChatGPT, Perplexity, Gemini, Google AI Overviews, Claude) to verify actual citations; auto-generates llms.txt, JSON-LD schema, and robots.txt rules with CLI, Python library, MCP server, Astro integration, and CI/CD support. 502 stars, Python.
+- [SERP AI](https://neocortexai.in/serp-ai) - Local Chrome extension for Google SERP analysis, keyword rank tracking, and on-page SEO audits.
 
 - [AutoGEO](https://github.com/cxcscmu/AutoGEO) - ICLR 2026 implementation automatically extracting content preferences from generative engines and rewriting documents to improve AI citation rates; two modes: AutoGEOAPI (prompt-based) and AutoGEOMini (RL-trained), evaluated with GEO visibility score and GEU utility preservation metric. 177 stars, Python.
 
